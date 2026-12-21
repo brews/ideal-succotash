@@ -666,14 +666,14 @@ wheels = [
 
 [[package]]
 name = "isku"
-version = "0.4.0"
+version = "0.5.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "xarray" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/8f/26/580166d011ae8c88feccad683f7abc1851f7f8b5fb5ac47f73717b12b20f/isku-0.4.0.tar.gz", hash = "sha256:fec4cf3f27fc1e0c2e0e93c579a606709efb3f029fe50a967c2a00d82d6c5584", size = 5704, upload-time = "2026-07-24T21:09:07.464Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/02/13/27f104e2f419567e64b69475245f30fd171fad69eab90c86054470b00551/isku-0.5.0.tar.gz", hash = "sha256:481448555b661091942b5c054a0073ea65e842a9b219adeb61dd0c0ba4053236", size = 6429, upload-time = "2026-12-08T23:37:36.751Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/ef/23/bf7db8c403d875be24d345634e6db05839e2ceda1d7e889a392e07b0a1f6/isku-0.4.0-py3-none-any.whl", hash = "sha256:7dc3bee38a114ac862f96c74afdc4621259958a0841027ee46cb872058acc23f", size = 6646, upload-time = "2026-07-24T21:09:06.446Z" },
+    { url = "https://files.pythonhosted.org/packages/89/7b/1b6ca490d76a3d990eb8d3dca9ef677aeaf03388f53d0847bccd7b2727f4/isku-0.5.0-py3-none-any.whl", hash = "sha256:9bd03627471c3dca7eb44fb494e04ddd89fe4254f2b9153c15d19c6d83532341", size = 6762, upload-time = "2026-12-08T23:37:35.898Z" },
 ]
 
 [[package]]
